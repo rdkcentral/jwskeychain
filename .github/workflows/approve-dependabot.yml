@@ -13,5 +13,5 @@ permissions:
 jobs:
   approve:
     # yamllint disable-line
-    uses: xmidt-org/shared-go/.github/workflows/approve-dependabot.yml@5b512e790b0486d5e09c2f553175835afd509c4f # v4.13.22
+    uses: rdkcentral/shared-go/.github/workflows/approve-dependabot.yml@50dfedc09d754fd63afa8a1962ac84205e8a9715 # v5.0.0
     secrets: inherit

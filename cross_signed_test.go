@@ -12,9 +12,9 @@ import (
 	"time"
 
 	"github.com/lestrrat-go/jwx/v3/jws"
+	"github.com/rdkcentral/jwskeychain/keychaintest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/jwskeychain/keychaintest"
 )
 
 func TestCrossSigning(t *testing.T) {

@@ -1,4 +1,4 @@
-module github.com/xmidt-org/jwskeychain
+module github.com/rdkcentral/jwskeychain
 
 go 1.26
 
