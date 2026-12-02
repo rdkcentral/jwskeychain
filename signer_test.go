@@ -9,8 +9,8 @@ import (
 	"testing"
 
 	"github.com/lestrrat-go/jwx/v3/jwa"
+	"github.com/rdkcentral/jwskeychain/keychaintest"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/jwskeychain/keychaintest"
 )
 
 func TestSigner(t *testing.T) {

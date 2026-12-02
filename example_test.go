@@ -8,8 +8,8 @@ import (
 
 	"github.com/lestrrat-go/jwx/v3/jwa"
 	"github.com/lestrrat-go/jwx/v3/jws"
-	"github.com/xmidt-org/jwskeychain"
-	"github.com/xmidt-org/jwskeychain/keychaintest"
+	"github.com/rdkcentral/jwskeychain"
+	"github.com/rdkcentral/jwskeychain/keychaintest"
 )
 
 func CreateSignedJWT(keychain keychaintest.Chain, payload []byte) ([]byte, error) {
