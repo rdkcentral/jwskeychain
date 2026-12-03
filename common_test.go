@@ -6,7 +6,7 @@ package jwskeychain
 import (
 	"github.com/lestrrat-go/jwx/v2/jwa"
 	"github.com/lestrrat-go/jwx/v2/jws"
-	"github.com/xmidt-org/jwskeychain/keychaintest"
+	"github.com/rdkcentral/jwskeychain/keychaintest"
 )
 
 func createSignedJWT(keychain keychaintest.Chain) ([]byte, error) {

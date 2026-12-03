@@ -14,9 +14,9 @@ import (
 
 	"github.com/lestrrat-go/jwx/v2/jwa"
 	"github.com/lestrrat-go/jwx/v2/jws"
+	"github.com/rdkcentral/jwskeychain/keychaintest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/jwskeychain/keychaintest"
 )
 
 type jwtTest struct {
