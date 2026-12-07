@@ -3,7 +3,7 @@ module github.com/rdkcentral/jwskeychain
 go 1.26
 
 require (
-	github.com/lestrrat-go/jwx/v3 v3.5.0
+	github.com/lestrrat-go/jwx/v3 v3.5.1
 	github.com/stretchr/testify v1.12.1
 )
 
